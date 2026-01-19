@@ -1,0 +1,44 @@
+server:
+  port: 8090
+
+spring:
+  ai:
+    openai:
+      api-key: sk-zhuppcqfhrrddhimyvveubixujmocycdfachtdygizgnkwmo
+      base-url: https://api.siliconflow.cn
+#      api-key: sk-7e036ba7debe44ce831384b26c5af6c6
+#      base-url: https://api.deepseek.com
+      chat:
+        options:
+          model: Pro/deepseek-ai/DeepSeek-V3.1-Terminus
+#          model: deepseek-chat
+          max-tokens: 8192
+          temperature: 0
+#          top-p: 0.1
+#          response-format:
+#            type: json-object
+#    alibaba:
+#      agent:
+#        proxy:
+#          nacos:
+#            serverAddr: 10.10.20.39:8848
+#            username: nacos
+#            password: qzNacos@52
+#            namespace: spring-ai-alibaba
+#            promptKey: mse-nacos-helper
+    alibaba:
+      python:
+        home: D:/workspaces/appbrick/spring-ai-alibaba-demo/.venv
+#management:
+#  otlp:
+#    tracing:
+#      endpoint: http://localhost:4318/v1/traces
+#  opentelemetry:
+#    resource-attributes:
+#      service:
+#        name: agent-nacos-prompt-test
+#        version: 1.0
+
+logging:
+  level:
+    com.alibaba.cloud.ai: TRACE
